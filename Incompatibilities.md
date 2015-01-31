@@ -1,4 +1,4 @@
-Foreign Linux uses a dynamic binary translator to run the application binary. This is because it can not run application binaries directly due to some incompatibilities between Linux and Windows. This article presents them.
+Foreign Linux uses a dynamic binary translator to run the application binary. This is because it can not run application binaries directly due to some incompatibilities between Linux and Windows. This article describes them.
 
 # Segment register handling (x86 and x64)
 On x86 architecture, the ***fs*** and ***gs*** segment register are commonly used to implement thread local storage (TLS) as they provide an additional displacement base for addresses. But their usage between Linux and Windows are different and incompatible.
@@ -14,9 +14,9 @@ I was once excited to try utilizing these mechanisms, but eventually failed. The
 One possible way to mitigate the TLS mechanism is to leave ***fs*** and ***gs*** register as invalid, and depends on exception to intercept access to TLS storage. This is painfully slow and not always work.
 
 # syscall instruction (x64)
-The x64 Glibc uses the "syscall" instruction for entry to kernel mode. Unfortunately Windows uses this too. This makes intercepting system calls virtually impossible without implicit application patching.
+The x64 Glibc uses the `syscall' instruction for entry to kernel mode. Unfortunately Windows uses this too. This makes intercepting system calls virtually impossible without explicit application patching.
 
 # Redzone (x64)
-One big issue for x64 is the redzone calling convention. In x64 Linux, 128-byte stack space beyond the RSP register is considered `redzone' and is guaranteed to not be modified by signal handlers or interrupt handlers. But on Windows, anything beyond RSP is considered volatile. For example, when an exception occurs, the kernel will directly write context information to the stack beyond RSP and handle execution to application exception handler. This one single mismatch makes running x64 Linux applications directly under Windows impossible.
+One big issue for x64 is the redzone calling convention. In x64 Linux, 128-byte stack space beyond the RSP register is considered `redzone' and is guaranteed to not be modified by signal handlers or interrupt handlers. But on Windows, anything beyond RSP is considered volatile. For example, when an exception occurs, the kernel will directly write context information to the stack beyond RSP and delegate execution to application exception handler. This one single mismatch makes running x64 Linux applications directly under Windows impossible.
 
 
