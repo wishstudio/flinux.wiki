@@ -1,5 +1,5 @@
 Welcome to Foreign Linux. This guide is for helping new users easily start their journey of Foreign Linux.
-Foreign Linux is still in early stage. It is intended for use with professionals with moderate Linux knowledge. Users not familiar with a terminal based Linux environment is not encouraged to use it at this point.
+Foreign Linux is still in early stage. It is intended for use with professionals with moderate Linux knowledge. Users not familiar with a terminal based Linux environment are not encouraged to use it at this point.
 Before you start please be ware that this is experimental software. Back up your data before use it.
 
 ## System requirements
