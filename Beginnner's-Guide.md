@@ -13,7 +13,7 @@ Foreign Linux is a translator for running Linux applications on Windows. But it 
 To simplify this process, a tarball is created and can be acquired [here](https://xysun.me/static/flinux-archlinux.7z). This tarball contains a bootstrapped Arch Linux distribution with the latest Foreign Linux executable.
 
 ## Enter the environment
-After extracting the tarball, you can simply double click the "run_base.cmd" batch script to enter the Arch Linux environment. Now you can walk around by invoking your favorite Linux commands. Don't be surprised if something crashes out. You may soon notice the default Arch Linux installation does not contain many useful stuff, we have to use the package manager to install additional software.
+After extracting the tarball, you can simply double click the "run_bash.cmd" batch script to enter the Arch Linux environment. Now you can walk around by invoking your favorite Linux commands. Don't be surprised if something crashes out. You may soon notice the default Arch Linux installation does not contain many useful stuff, we have to use the package manager to install additional software.
 
 ## Configure pacman mirror
 For convenience, the mirror for pacman is preconfigured to the default worldwide mirror. You may change this by editing "/etc/pacman.d/mirrorlist". You can uncomment an existing server or add a local one.
