@@ -18,4 +18,4 @@ There are of course other similar projects doing the same thing. But as far as I
 
 * [LBW](http://lbw.sourceforge.net): Linux Binaries on Windows uses Interix to implmenet many POSIX functions, notably fork(). As Interix is now deprecated, LBW is no longer useful.
 
-* [Line](http://sourceforge.net/projects/line): Linux Is Not an Emulator is a very early project to run linux binaries on Windows. It sill work on Win8 x64 as I tested. It uses Cygwin for POSIX layer thus no efficient fork().
+* [LINE](http://sourceforge.net/projects/line): LINE Is Not an Emulator is a very early project to run linux binaries on Windows. It sill work on Win8 x64 as I tested. It uses Cygwin for POSIX layer thus no efficient fork().
