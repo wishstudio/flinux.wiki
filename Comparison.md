@@ -1,7 +1,7 @@
 This article describes similarities and differences between Foreign Linux and other similar projects.
 
 ## Introduction
-Foreign LINUX serves as a low level emulator (LLE) unlike WINE or cygwin which is an HLE (high level emulator). We only implement kernel system calls and use the original unmodified system librareis to provide common ABIs. This greatly reduces the amount of work and improves emulation accuracy.
+Foreign LINUX serves as a low level emulator (LLE) unlike WINE or cygwin which is an HLE (high level emulator). We only implement kernel system calls and use the original unmodified system libraries to provide common ABIs. This greatly reduces the amount of work and improves emulation accuracy.
 
 Foreign LINUX dynamically translates Linux system calls to their Windows equivalents, or emulates them if not directly available natively (notably fork). This is like WINE. But due to some incompatibilities between the two systems and the limitations of Windows, the binary cannot be directly run like in WINE. Instead I implemented a dynamic binary translator to process the binaries and transform the incompatible bits before it is run.
 
