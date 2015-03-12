@@ -27,7 +27,7 @@ flinux busybox --help
 If you see a list of supported commands of the busybox binary, things are working and you can continue.
 
 # Install ArchLinux tarball
-Download the latest ArchLinux bootstrap tarball from an ArchLinux mirror. For example https://mirrors.kernel.org/archlinux/iso/latest/. The file should be named like "archlinux-bootstrap-2015.01.01-i686.tar.gz". Place it in the working directory. Run the following command to extract the tarball.
+Download the latest ArchLinux i686 (not x86-64) bootstrap tarball from an ArchLinux mirror. For example https://mirrors.kernel.org/archlinux/iso/latest/. The file should be named like "archlinux-bootstrap-2015.01.01-i686.tar.gz". Place it in the working directory. Run the following command to extract the tarball.
 
 ```
 flinux busybox tar xvzf archlinux-bootstrap-2015.01.01-i686.tar.gz
