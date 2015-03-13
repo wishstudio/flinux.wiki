@@ -1,4 +1,4 @@
-***NOTE: This is for advanced users only. Ordinary users should visit [Beginner's Guide](https://github.com/wishstudio/flinux/wiki/Beginnner's-Guide).***
+***NOTE: This is for advanced users only. Ordinary users should visit [Beginner's Guide](https://github.com/wishstudio/flinux/wiki/Beginner's-Guide).***
 
 This article describes the steps to manually install a working [ArchLinux](http://www.archlinux.org) distribution under Foreign Linux. Here "working" means the ArchLinux package manager *pacman*, along other basic utilities like *bash* is working. You may find other applications to fail, which is normal given the current state of Foreign Linux.
 
