@@ -59,14 +59,33 @@ match:
 pop ecx
 lea esp, [esp+4]
 jmp $translated_pc
+```
 
 The target `next-sieve` points to the next sieve in the same hash bucket. The last sieve in the bucket has this value set to `sieve_fallback` which fallback to C code.
 
 ## Return handling
-TBA
+The `ret` instruction is a special form of indirect branching which is highly predictable. To optimize this we apply the technique called "return cache". The return cache is a hash table consists of mappings of return addresses. Each hash bucket has only one entry. When a call instruction is executed, the translated pc of return address is written to the hash table bucket. When a return instruction is executed, it hashes the return address on stack and **blindly** jumps to the corresponding hash entry. The cached return address may be incorrect. To handle this case, a small stub is added after the call instruction.
+
+```
+call_postamble:
+push ecx
+mov ecx, [esp+4]
+lea ecx, [ecx-$source_pc]
+jecxz match
+jmp sieve-fallback
+
+match:
+pop ecx
+lea esp, [esp+4]
+... code after call ...
+```
+
+Here we take the fact that a return cache entry can only be written by a call instruction. When initializing the return cache is filled with `sieve-fallback`.
 
 ## Call return pair optimization
-TBA
+Modern CPUs have advanced branch prediction mechanisms to improve execution efficiency. One of such optimization is called "return stack buffer". It is a ring buffer which is a stack like cache of return addresses. When `call` instruction is executed, the return address is pushed to the buffer. When `ret` is executed, the stack top is popped and used as a prediction of target address. To take advantages of this, `call` and `ret` instructions must be in pair. In traditional dynamic binary translation systems both the two instruction are usually implemented using `jmp` instructions to various trampolines which totally missed the return stack buffer optimization.
+
+In Foreign Linux, the `call` and `ret` instructions are kept with surrounding stub code to take advantage of the return stack buffer.
 
 ## CPUID emulation
 Since each instruction must be explicitly supported to work. We cannot pass the CPUID information of the host directly to the application. Consider the scenario when AVX is not supported in flinux but the CPU supports it. Directly using native CPUID will make the application think they can use AVX instruction which they can't. Therefore we have to intercept CPUID instruction and mask out features we don't support.
