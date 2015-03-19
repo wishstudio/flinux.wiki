@@ -1,6 +1,6 @@
 Welcome to Foreign Linux. This guide is for helping new users easily start their journey of Foreign Linux.
 Foreign Linux is still in early stage. It is intended for use with professionals with moderate Linux knowledge. Users not familiar with a terminal based Linux environment are not encouraged to use it at this point.
-Before you start please be ware that this is experimental software. Back up your data before use it.
+Before you start please be aware that this is experimental software. Back up your data before you use it.
 
 ## System requirements
 Foreign Linux should run on any 32-bit or 64-bit Windows editions since Windows 7. Windows 8 or later is recommended as new features requiring Windows 8 will be added. Foreign Linux makes use of many new APIs shipped since Windows 7. Thus Windows versions before 7 will never be supported.
