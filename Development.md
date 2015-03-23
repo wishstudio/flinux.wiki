@@ -14,8 +14,8 @@ If you have other issues, please let me know.
 ```
 binfmt/: ELF format definitions
 common/: Linux kernel headers (reorganized)
-core/: Core data structures
 dbt/: Dynamic binary translator
+lib/: Core data structures and library functions
 fs/: Virtual file system handlers
 syscall/: Implementation of most system calls
 ```
