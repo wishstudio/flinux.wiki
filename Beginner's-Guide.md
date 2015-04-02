@@ -7,13 +7,13 @@ Foreign Linux should run on any 32-bit or 64-bit Windows editions since Windows 
 
 I have tested Foreign Linux on 64-bit Windows 8, 8.1 and 10 Technical Preview, and once on 32-bit Windows 7. If there are any issues on your version please let me know.
 
-## Acquire tarball
+## Acquire archive
 Foreign Linux is a translator for running Linux applications on Windows. But it is not a system or distribution. To make use of it, you have to acquire native Linux software. This initial bootstrapping could be tricky (see [here](https://github.com/wishstudio/flinux/wiki/ArchLinux-installation-steps)).
 
-To simplify this process, a tarball is created and can be acquired [here](https://xysun.me/static/flinux-archlinux.7z). This tarball contains a bootstrapped Arch Linux distribution with the latest Foreign Linux executable.
+To simplify this process, an archive is created and can be acquired [here](https://xysun.me/static/flinux-archlinux.7z). This archive contains a bootstrapped Arch Linux distribution with the latest Foreign Linux executable.
 
 ## Enter the environment
-After extracting the tarball, you can simply double click the "run_bash.cmd" batch script to enter the Arch Linux environment. Now you can walk around by invoking your favorite Linux commands. Don't be surprised if something crashes out. You may soon notice the default Arch Linux installation does not contain many useful stuff, we have to use the package manager to install additional software.
+After extracting the archive, you can simply double click the "run_bash.cmd" batch script to enter the Arch Linux environment. Now you can walk around by invoking your favorite Linux commands. Don't be surprised if something crashes out. You may soon notice the default Arch Linux installation does not contain many useful stuff, we have to use the package manager to install additional software.
 
 ## Configure pacman mirror
 For convenience, the mirror for pacman is preconfigured to the default worldwide mirror. You may change this by editing "/etc/pacman.d/mirrorlist". You can uncomment an existing server or add a local one.
