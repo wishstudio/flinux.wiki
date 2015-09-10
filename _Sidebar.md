@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Screenshots]]
 * [[Comparison]]
 * [[Features]]
 
