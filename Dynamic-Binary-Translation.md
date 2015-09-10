@@ -1,4 +1,4 @@
-Foreign LINUX comes with a fast dynamic binary translator. It is capable of translating Linux binaries on the fly to overcome difficulties noted in [incompatibilities](https://github.com/wishstudio/flinux/wiki/Incompatibilities). Its code is located at "dbt/" in the source tree.
+Foreign LINUX comes with a fast dynamic binary translator. It is capable of translating Linux binaries on the fly to overcome difficulties noted in [[Difference between Linux and Windows]]. Its code is located at "dbt/" in the source tree.
 
 ## Basic translation loop
 The pseudo code is:
