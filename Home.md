@@ -1,1 +1,28 @@
-Welcome to the flinux wiki!
+Foreign LINUX is a dynamic binary translator and a Linux system call interface emulator for the Windows platform. It is capable of running *unmodified* Linux binaries on Windows without any drivers or modifications to the system. It now runs a large bunch of console applications and some GUI applications.
+
+This project is in heavy development. It is currently capable of running many Linux utilities. Including but not limiting to:
+
+* Shells: **bash**, **zsh**, **midnight commander**
+* Editors: **vi**, **vim**, **nano**
+* Development tools: **python**, **gcc**, **git**
+* Package managers: **pacman**
+* Terminal-based games: **vitetris**, **nethack**
+* Network utilities: **wget**, **curl**, **ssh**, **lynx**
+* GUI applications: **xeyes**, **xclock**, **xchm**, **gtk3-demo**, **gedit**
+
+## Quick start
+Download a premade archlinux environment [here](https://xysun.me/static/flinux-archlinux.7z).
+
+Extract it anywhere on your harddrive. Then run `run_bash.cmd` to open bash. You will get a minimal archlinux environment.
+
+Then you can run `pacman -Syu` to update all packages to the current version. Then use `pacman -S <name>` to install any packages you want.
+
+## Contributing
+This project still lacks functionality required for many Linux applications. Any help is greatly appreciated. You can contribute using the following ways:
+
+* Contribute code. Visit [[development guideline]] and our [[TODO list]].
+* Test programs and report bugs. Read [[report a bug]] first.
+* Help with the documentations.
+
+## License
+This software is licensed in GPLv3+.
