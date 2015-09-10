@@ -8,8 +8,9 @@ User guides:
 * [[Report a bug]]
 
 Developer guides:
-* [[Development Guideline]]
 * [[TODO List]]
+* [[Development Guideline]]
+* [[Add a system call]]
 
 Implementation details:
 * [[Dynamic Binary Translation]]
