@@ -11,6 +11,7 @@ Developer guides:
 * [[TODO List]]
 * [[Development Guideline]]
 * [[Add a system call]]
+* [[Difference between Linux and Windows]]
 
 Implementation details:
 * [[Dynamic Binary Translation]]
