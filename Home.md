@@ -17,6 +17,8 @@ Extract it anywhere on your harddrive. Then run `run_bash.cmd` to open bash. You
 
 Then you can run `pacman -Syu` to update all packages to the current version. Then use `pacman -S <name>` to install any packages you want.
 
+Development snapshots: you can download development versions of the software [here](https://ci.appveyor.com/project/wishstudio/flinux/build/artifacts). Just replace the two executables (flinux.exe and flog.exe) for an update.
+
 ## Contributing
 This project still lacks functionality required for many Linux applications. Any help is greatly appreciated. You can contribute using the following ways:
 
