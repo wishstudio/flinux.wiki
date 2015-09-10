@@ -19,6 +19,7 @@ This list is always incomplete, missing functionalities and new ideas are always
 * Implement AF_LOCAL/AF_UNIX sockets. [#56](https://github.com/wishstudio/flinux/issues/56)
 * Implement a debugger in flog. [#61](https://github.com/wishstudio/flinux/issues/61)
 * Implement inotify.
+* Implement process groups and controlling terminals.
 * Implement ptys.
 * Fix signal deliver bugs and crashes (most likely reside in dbt fix up code).
 * Find and squash data races. There might be many when forking in a multi-threaded program.
@@ -28,4 +29,5 @@ This list is always incomplete, missing functionalities and new ideas are always
 * Find a way to properly support SA_RESTART in signal handling
 * Implement efficient and correct epoll (at least support level triggered epoll).
 * Redesign dbt x86 decode table. [#62](https://github.com/wishstudio/flinux/issues/62)
+* Support arbitrary self-modifying code in dbt. (plus: make it efficient)
 * Make dbt dual x86/x64 compatible and then work towards full x64 support.
