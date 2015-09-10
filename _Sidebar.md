@@ -1,7 +1,6 @@
 * [[Home]]
 * [[Screenshots]]
 * [[Comparison]]
-* [[Features]]
 
 User guides:
 * [[Beginner's Guide]]
@@ -15,4 +14,14 @@ Developer guides:
 * [[Difference between Linux and Windows]]
 
 Implementation details:
-* [[Dynamic Binary Translation]]
+* [[Dynamic binary translation]]
+* [[Memory manager]]
+* [[fork()]]
+* [[Process management]]
+* [[Multi-threading]]
+* [[Signal handling]]
+* [[Sockets]]
+* [[Console emulation]]
+* [[Path resolution]]
+* [[Virtual file system]]
+* [[poll() and select()]]
