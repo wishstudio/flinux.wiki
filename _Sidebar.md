@@ -14,9 +14,9 @@ Developer guides:
 * [[Difference between Linux and Windows]]
 
 Implementation details:
+* [[Logging]]
 * [[Dynamic binary translation]]
 * [[Memory manager]]
-* [[fork()]]
 * [[Process management]]
 * [[Multi-threading]]
 * [[Signal handling]]
