@@ -1,4 +1,4 @@
-Foreign LINUX comes with a fast dynamic binary translator. It is capable of translating Linux binaries on the fly to overcome difficulties noted in [[Difference between Linux and Windows]]. Its code is located at "dbt/" in the source tree.
+Foreign LINUX comes with a fast dynamic binary translator. It is capable of translating Linux binaries on the fly to overcome difficulties noted in [[difference between Linux and Windows]]. Its code is located at "dbt/" in the source tree.
 
 ## Basic translation loop
 The pseudo code is:
@@ -93,7 +93,7 @@ In Foreign Linux, the `call` and `ret` instructions are kept with surrounding st
 Since each instruction must be explicitly supported to work. We cannot pass the CPUID information of the host directly to the application. Consider the scenario when AVX is not supported in flinux but the CPU supports it. Directly using native CPUID will make the application think they can use AVX instruction which they can't. Therefore we have to intercept CPUID instruction and mask out features we don't support.
 
 ## GS segment register handling
-The rationality of this is described in [Incompatibilities](https://github.com/wishstudio/flinux/wiki/Incompatibilities). As we cannot safely use the GS segment register in Windows, all such instructions must be converted to a form which does not use the register.
+The rationality of this is described in [[difference between Linux and Windows]]. As we cannot safely use the GS segment register in Windows, all such instructions must be converted to a form which does not use the register.
 
 For general instructions referencing memory with GS-offset, such as `gs:[base_reg+index_reg*scale+offset]`, the instruction is translated like below.
 
@@ -106,6 +106,3 @@ mov temp_reg, fs:[scratch]
 ```
 
 For special instructions, the handling is similar.
-
-## References
-TBA
