@@ -26,6 +26,7 @@ This list is always incomplete, missing functionalities and new ideas are always
 * Implement better system call logging. Maybe something like a native `strace` will pretty prints arguments and results. But we need to make sure we don't introduce code bloat.
 
 ## Hard tasks
+* Implement advisory file locking system calls
 * Find a way to properly support SA_RESTART in signal handling
 * Implement efficient and correct epoll (at least support level triggered epoll).
 * Redesign dbt x86 decode table. [#62](https://github.com/wishstudio/flinux/issues/62)
