@@ -3,9 +3,7 @@ Foreign Linux is still in early stage. It is intended for use with professionals
 Before you start please be aware that this is experimental software. Back up your data before you use it.
 
 ## System requirements
-Foreign Linux should run on any 32-bit or 64-bit Windows editions since Windows 7. Windows 8 or later is recommended as multi threading requires Windows 8. Foreign Linux makes use of many new APIs shipped since Windows 7. Thus Windows versions before 7 will never be supported.
-
-I have tested Foreign Linux on 64-bit Windows 8, 8.1 and 10, and once on 32-bit Windows 7. If there are any issues on your version please let me know.
+Foreign Linux should run on any 32-bit or 64-bit Windows editions since Windows 8. Support for Windows 7 or earlier versions is removed in 0.2.
 
 ## Acquire archive
 Foreign Linux is a translator for running Linux applications on Windows. But it is not a system or distribution. To make use of it, you have to acquire native Linux software. This initial bootstrapping could be tricky (see [here](https://github.com/wishstudio/flinux/wiki/ArchLinux-installation-steps)).
