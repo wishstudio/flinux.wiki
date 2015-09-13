@@ -54,14 +54,6 @@ echo "nameserver 8.8.8.8" > /etc/resolv.conf
 curl http://www.google.com # for test
 ```
 
-## Fake /etc/mtab
-Currently Foreign Linux does not have working "/proc" file system or mount table, thus a program trying to visit /etc/mtab (which points to /proc/self/mounts) will notice an error. We work around this by create a fake file.
-
-```
-rm /etc/mtab
-echo "none / ntfs" > /etc/mtab
-```
-
 ## Disable pacman signature verification
 GnuPG currently does not run under Foreign Linux because of its use of threads. Hence signature verification must be disabled to get pacman working. Pick up a text editor and open "/etc/pacman.conf". Replace the following line:
 
