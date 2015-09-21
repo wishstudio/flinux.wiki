@@ -44,8 +44,6 @@ Create file "start.cmd" with the following content:
 Run the batch file, you should have a working bash prompt now. All commands below are executed in bash.
 
 # Set up environment
-Due to some missing functionality in current Foreign Linux, some modifications must be made to the distribution to make it fully working.
-
 ## Set up DNS server.
 Add the server 8.8.8.8 (or change to whatever you prefer) to resolv.conf.
 
