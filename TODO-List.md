@@ -24,11 +24,11 @@ This list is always incomplete, missing functionalities and new ideas are always
 * Fix signal deliver bugs and crashes (most likely reside in dbt fix up code).
 * Find and squash data races. There might be many when forking in a multi-threaded program.
 * Implement better system call logging. Maybe something like a native `strace` will pretty prints arguments and results. But we need to make sure we don't introduce code bloat.
+* Implement AVX/AVX2 decoding and translation in dbt.
 
 ## Hard tasks
 * Implement advisory file locking system calls
 * Find a way to properly support SA_RESTART in signal handling
 * Implement efficient and correct epoll (at least support level triggered epoll).
-* Redesign dbt x86 decode table. [#62](https://github.com/wishstudio/flinux/issues/62)
 * Support arbitrary self-modifying code in dbt. (plus: make it efficient)
 * Make dbt dual x86/x64 compatible and then work towards full x64 support.
