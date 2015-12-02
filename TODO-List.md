@@ -9,11 +9,9 @@ This list is always incomplete, missing functionalities and new ideas are always
 * Add assertion routines. [#54](https://github.com/wishstudio/flinux/issues/54)
 * Test and support flinux on case-sensitive NTFS file systems. [#55](https://github.com/wishstudio/flinux/issues/55)
 * Add support for chroot.
-* Add support for accessing native Windows drives. Using the msys way (/c, /d, ...) or cygwin way (/cygdrive/c/, /cygdrive/d/, ...)
 * Implement more nodes in /proc and /sys.
 * Clean up code and error messages.
 * Implement or emulate missing sockopts.
-* Implement missing socket functions, like listen() and bind().
 
 ## Intermediate tasks
 * Implement AF_LOCAL/AF_UNIX sockets. [#56](https://github.com/wishstudio/flinux/issues/56)
