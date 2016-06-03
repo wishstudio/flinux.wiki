@@ -16,6 +16,6 @@ There are of course other similar projects doing the same thing. But as far as I
 
 * [atratus](http://atratus.org): atratus uses a server-client architecture. The "kernel" process manages all "client" data and acts as a debugger of the client processes. The benefit of this approach is that clients can get a very clean memory layout which is useful for fork(), and the file sharing semantics can be easy to implement. But the downsides are the need to do process scheduling manually, and true multithreading will hardly work as one debug event will pause the whole process.
 
-* [LBW](http://lbw.sourceforge.net): Linux Binaries on Windows uses Interix to implement many POSIX functions, notably fork(). As Interix is now deprecated, LBW is no longer useful.
+* [LBW](http://cowlark.com/lbw/): Linux Binaries on Windows uses Interix to implement many POSIX functions, notably fork(). As Interix is now deprecated, LBW is no longer useful.
 
 * [LINE](http://sourceforge.net/projects/line): LINE Is Not an Emulator is a very early project to run linux binaries on Windows. It sill work on Win8 x64 as I tested. It uses Cygwin for POSIX layer thus no efficient fork().
