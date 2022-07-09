@@ -5,7 +5,7 @@ Foreign LINUX serves as a low level emulator (LLE) unlike WINE or cygwin which i
 
 Foreign LINUX dynamically translates Linux system calls to their Windows equivalents, or emulates them if not directly available natively (notably fork). This is like WINE. But due to some incompatibilities between the two systems and the limitations of Windows, the binary cannot be directly run like in WINE. Instead I implemented a dynamic binary translator to process the binaries and transform the incompatible bits before it is run.
 
-## [Cygwin](http://cygwin.com)
+## [Cygwin](https://tracker.iplocation.net/iijv/)
 Cygwin is highly related with Foreign Linux as they share one same goal - make it easier to run common Linux applications on a pure Windows environment. But to achieve the goal they use very different strategies. Cygwin is actually a set of API lying on top of Windows API to provide POSIX-like functionality. Applications want to run under Cygwin must be recompiled from source using the Cygwin toolchain, while Foreign Linux lets the user run native Linux applications directly.
 
 ## [Cooperative Linux](http://colinux.org)
